@@ -1,0 +1,22 @@
+name: python-test
+
+on: push
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      # get code from repo
+      - name: get repo_code
+        uses: actions/checkout/@v6
+
+      # set up python environment
+      - name: setup-python
+        uses: actions/setup-python/@v6
+        with:
+          python-version: "3.12"
+
+      # run the main.py
+      - name: run main.py
+        run: python main.py
