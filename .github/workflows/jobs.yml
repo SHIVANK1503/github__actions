@@ -1,0 +1,23 @@
+name: Python Tests
+
+on: push
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      # Check out your repository code
+      - name: get_repo_code
+        uses: actions/checkout@v4
+
+      # Set up the Python environment
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      # Run the test suite
+      - name: Run test with pytest
+        run: pytest
