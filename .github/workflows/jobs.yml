@@ -27,4 +27,4 @@ jobs:
 
       # Run the test suite
       - name: Run test with main file
-        run: main.py
+        run: python main.py
