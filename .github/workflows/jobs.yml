@@ -18,6 +18,13 @@ jobs:
           python-version: "3.12"
           cache: "pip"
 
+      # Install dependecies
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+          pip install pytest
+
       # Run the test suite
       - name: Run test with pytest
         run: pytest
