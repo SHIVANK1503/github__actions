@@ -18,7 +18,9 @@ async def main():
         func2()
     )
 
-start = time.perf_counter()
-asyncio.run(main())
-end = time.perf_counter()
-print(end-start)
+
+if __name__ == "__main__":
+    start = time.perf_counter()
+    asyncio.run(main())
+    end = time.perf_counter()
+    print(end-start)
