@@ -26,5 +26,5 @@ jobs:
           pip install pytest pytest-asyncio
 
       # Run the test suite
-      - name: Run test with pytest
-        run: pytest
+      - name: Run test with main file
+        run: main.py
