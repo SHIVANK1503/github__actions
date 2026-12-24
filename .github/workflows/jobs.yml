@@ -9,11 +9,11 @@ jobs:
     steps:
       # Check out your repository code
       - name: get_repo_code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       # Set up the Python environment
       - name: Set up Python 3.12
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: "pip"
