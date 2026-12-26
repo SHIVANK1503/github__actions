@@ -1,0 +1,21 @@
+name: ci_cd_pipeline
+
+on: push
+
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+
+    steps:
+      # Code
+      - name: "Code"
+        uses: actions/checkout@v6
+
+      - name: "Build"
+        run: echo "This is build state"
+
+      - name: "Test"
+        run: echo "This is a test state"
+
+      - name: "Deploy"
+        run: echo "This is a deploy"
